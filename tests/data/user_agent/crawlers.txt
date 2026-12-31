@@ -4158,3 +4158,8 @@ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)
 IAS Wombles (ias_wombles; http://integralads.com/site-indexing-policy/)
 Mozilla/5.0 (compatible; DomainProbe/1.1; +https://example.local)
 MyCellar/1.0 (https://www.mycellar.world)
+Mozilla/5.0 (compatible; CoupsSiteCheck/1.0; +https://gocoups.com)
+Trustpilot-websitescreenshotcreator/1.0
+Google-Edu
+Google-Cloud-Tasks
+Google-analytics-postbacks
