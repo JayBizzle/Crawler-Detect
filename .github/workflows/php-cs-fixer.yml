@@ -19,7 +19,7 @@ jobs:
             # static-analysis.yml. 7.4 is the oldest PHP php-cs-fixer 3.x
             # runs on, the closest it can get to the 7.2 floor.
             -   name: Setup PHP, with php-cs-fixer
-                uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+                uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
                 with:
                     php-version: 7.4
                     tools: php-cs-fixer:3.95.30
@@ -29,6 +29,6 @@ jobs:
                 run: php-cs-fixer fix --allow-risky=yes
 
             -   name: Commit changes
-                uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+                uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
                 with:
                     commit_message: Fix styling
